@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm ANNU KUSHWAHA</h1>
+<h1 align="center">I'm ANNU KUSHWAHA</h1>
 <h3 align="center">A passionate Web developer from India</h3>
 <img align = "right" alt = "coding" width="400" src = "https://i.pinimg.com/originals/75/87/df/7587df77ef521cf98057d0028ee983f1.gif">
 
